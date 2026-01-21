@@ -1,0 +1,72 @@
+/* purgecss start ignore */
+.faircom-map-plugin{
+	box-sizing: border-box;
+	*, *::before, *::after {
+    	box-sizing: border-box;
+	}
+	@import "old-site";
+	@import "variables";
+	@import "utilities";
+	@import "slick";
+	@import "slick-theme";
+	@import "forms";
+	@import "steps";
+	@import "packages";
+	@import "buttons";
+	@import "map";
+	@import "provider-cards";
+}
+
+body:not(.home) {
+	.faircom-map-plugin{
+	  #map-search{
+		margin-left: auto;
+		margin-right: auto;
+	  }
+	}  
+  }
+
+   .home{
+		#faircom-provider-results {
+			@media only screen and (min-width: 1050px) {
+				left: 25%;
+			}
+
+			@media only screen and (min-width: 1400px) {
+				left: 43%;
+			}
+		}
+		.faircape-loader-big{
+			position: fixed;
+			top:0;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			margin: auto;
+			border: 2px solid rgba(22,157,167,.2);
+			border-left-color: #ff6900;
+		}
+  }
+
+.ui-widget.ui-widget-content{
+	padding: 5px;
+	line-height: 1.2;
+	max-width: 460px!important;
+	font-weight: normal;
+}
+.ui-menu .ui-menu-item{
+	font-size: 15px;
+	padding: 5px 8px;
+	font-weight: normal;
+	&.ui-state-focus{
+		font-weight: normal;
+		border:1px solid darken(#169DA7, 5%);
+		background: #169DA7;
+		color:#fff;
+		border-radius: 2px;
+		.ui-state-highlight, .ui-widget-content .ui-state-highlight, .ui-widget-header .ui-state-highlight{
+			//color:#fff;
+		}
+	}
+}
+/* purgecss end ignore */

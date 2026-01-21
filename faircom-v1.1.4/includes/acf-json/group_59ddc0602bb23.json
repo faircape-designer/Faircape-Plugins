@@ -1,0 +1,279 @@
+{
+    "key": "group_59ddc0602bb23",
+    "title": "Router options",
+    "fields": [
+        {
+            "key": "field_59b8f6fe44fbd",
+            "label": "Installation fee",
+            "name": "installation_fee",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "R",
+            "append": "",
+            "min": "",
+            "max": "",
+            "step": "0.01"
+        },
+        {
+            "key": "field_59fac8fbf87e5",
+            "label": "Low-speed Router options < 100mbps",
+            "name": "low_speed_router_options",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add router",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_6660191cc093f",
+                    "label": "Free to use",
+                    "name": "free_to_use",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "min": "",
+                    "max": "",
+                    "placeholder": "",
+                    "step": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_59fac8fbf87e5"
+                },
+                {
+                    "key": "field_59facb81f87e6",
+                    "label": "Once off router fee",
+                    "name": "once_off_router_fee",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "R",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "0.01",
+                    "parent_repeater": "field_59fac8fbf87e5"
+                },
+                {
+                    "key": "field_59facbcbf87e7",
+                    "label": "Monthly router fee",
+                    "name": "monthly_router_fee",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "R",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "0.01",
+                    "parent_repeater": "field_59fac8fbf87e5"
+                },
+                {
+                    "key": "field_59facd65f87e8",
+                    "label": "Number of months",
+                    "name": "number_of_months",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "",
+                    "parent_repeater": "field_59fac8fbf87e5"
+                }
+            ]
+        },
+        {
+            "key": "field_59fae6453f8e6",
+            "label": "High-speed Router options > 100mbps (copy)",
+            "name": "high_speed_router_options",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add router",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_66601956c0940",
+                    "label": "Free to use",
+                    "name": "free_to_use",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "min": "",
+                    "max": "",
+                    "placeholder": "",
+                    "step": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_59fae6453f8e6"
+                },
+                {
+                    "key": "field_59fae6453f8e7",
+                    "label": "Once off router fee",
+                    "name": "once_off_router_fee",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "R",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "0.01",
+                    "parent_repeater": "field_59fae6453f8e6"
+                },
+                {
+                    "key": "field_59fae6453f8e8",
+                    "label": "Monthly router fee",
+                    "name": "monthly_router_fee",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "R",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "0.01",
+                    "parent_repeater": "field_59fae6453f8e6"
+                },
+                {
+                    "key": "field_59fae6453f8e9",
+                    "label": "Number of months",
+                    "name": "number_of_months",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "min": 0,
+                    "max": "",
+                    "step": "",
+                    "parent_repeater": "field_59fae6453f8e6"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "provider"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1717574017
+}

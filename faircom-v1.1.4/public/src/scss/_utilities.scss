@@ -1,0 +1,244 @@
+@mixin breakpoint($point) {
+  @if $point == small {
+    @media (max-width: 639px) {
+      @content;
+    }
+  } @else if $point == medium {
+    @media (min-width: 640px) {
+      @content;
+    }
+  } @else if $point == large {
+    @media (min-width: 1024px) {
+      @content;
+    }
+  } @else if $point == xlarge {
+    @media (min-width: 1200px) {
+      @content;
+    }
+  } @else if $point == xxlarge {
+    @media (min-width: 1440px) {
+      @content;
+    }
+  }
+}
+
+
+// RESPONSIVE MEDIA QUERIES
+// Small tablets and large smartphones (landscape view)
+$screen-xs-min: 0px;
+
+$screen-xs-max: 767px;
+
+$screen-sm-min: 767px;
+
+// Small tablets (portrait view)
+$screen-md-min: 830px;
+
+// Tablets and small desktops
+$screen-lg-min: 992px;
+
+$screen-lg-max: 1024px;
+
+// Large tablets and desktops
+$screen-xl-min: 1200px;
+
+// Small devices
+@mixin xs {
+  @media (min-width: #{$screen-xs-min}) {
+    @content;
+  }
+}
+
+@mixin xs-max {
+  @media (max-width: #{$screen-xs-max}) {
+    @content;
+  }
+}
+
+// Small devices
+@mixin sm {
+  @media (max-width: #{$screen-sm-min}) {
+    @content;
+  }
+}
+
+// Small devices
+@mixin sm-max {
+  @media (max-width: #{$screen-sm-min}) {
+    @content;
+  }
+}
+
+// Medium devices
+@mixin md {
+  @media (min-width: #{$screen-md-min}) {
+    @content;
+  }
+}
+
+@mixin md-max {
+  @media (max-width: #{$screen-lg-min}) {
+    @content;
+  }
+}
+
+// Large devices
+@mixin lg {
+  @media (min-width: #{$screen-lg-min}) {
+    @content;
+  }
+}
+
+@mixin lg-max {
+    @media (max-width: #{$screen-lg-max}) {
+      @content;
+    }
+  }
+
+// Extra large devices
+@mixin xl {
+  @media (min-width: #{$screen-xl-min}) {
+    @content;
+  }
+}
+
+@mixin quick-transition {
+  -webkit-transition: 0.1s ease-in-out;
+  -moz-transition: 0.1s ease-in-out;
+  -o-transition: 0.1s ease-in-out;
+  transition: 0.1s ease-in-out;
+}
+
+@mixin single-transition {
+  -webkit-transition: 0.25s ease-in-out;
+  -moz-transition: 0.25s ease-in-out;
+  -o-transition: 0.25s ease-in-out;
+  transition: 0.25s ease-in-out;
+}
+
+@mixin double-transition {
+  -webkit-transition: 0.5s ease-in-out;
+  -moz-transition: 0.5s ease-in-out;
+  -o-transition: 0.5s ease-in-out;
+  transition: 0.5s ease-in-out;
+}
+
+@mixin vertical-center {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/// Horizontally centers the element inside of its first non-static parent,
+/// @link http://www.sitepoint.com/centering-with-sass/ Centering With Sass
+@mixin horizontal-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/// Absolutely centers the element inside of its first non-static parent,
+/// @link http://www.sitepoint.com/centering-with-sass/ Centering With Sass
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@mixin clearfix {
+  &::before,
+  &::after {
+    content: " ";
+    display: table;
+  }
+
+  &::after {
+    clear: both;
+  }
+}
+.clearfix {
+  @include clearfix;
+}
+
+@mixin truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.truncate,
+.truncted {
+  @include truncate;
+}
+
+.hide {
+  display: none;
+}
+
+@mixin border-radius($arguments) {
+  -webkit-border-radius: $arguments;
+  -moz-border-radius: $arguments;
+  border-radius: $arguments;
+}
+
+.faircape-loader {
+  margin: 0 auto;
+  font-size: 10px;
+  position: relative;
+  text-indent: -9999em;
+  border-top: 1px solid rgba(22, 157, 167, 0.2);
+  border-right: 1px solid rgba(22, 157, 167, 0.2);
+  border-bottom: 1px solid rgba(22, 157, 167, 0.2);
+  border-left: 1px solid rgba(22, 157, 167, 1);
+  -webkit-animation: load8 500ms infinite linear;
+  animation: load8 500ms infinite linear;
+}
+
+.faircape-loader-big {
+  margin: 0 auto;
+  margin-top: 20px;
+  font-size: 10px;
+  position: relative;
+  text-indent: -9999em;
+  border-top: 2px solid rgba(22, 157, 167, 0.2);
+  border-right: 2px solid rgba(22, 157, 167, 0.2);
+  border-bottom: 2px solid rgba(22, 157, 167, 0.2);
+  border-left: 2px solid rgba(22, 157, 167, 1);
+  -webkit-animation: load8 500ms infinite linear;
+  animation: load8 500ms infinite linear;
+}
+
+.faircape-loader,
+.faircape-loader:after {
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+}
+
+.faircape-loader-big,
+.faircape-loader-big:after {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+@-webkit-keyframes load8 {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+@keyframes load8 {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,135 @@
+@use 'variables' as *;
+
+/* =========================
+   ADMIN CONFIG STYLES
+========================= */
+
+#repeater-container {
+  margin-top: 20px;
+}
+
+/* =========================
+   KIT CARD
+========================= */
+
+.kit {
+  border: 1px solid $brand-border;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: $light-grey;
+  border-radius: $radius-sm;
+
+  h3 {
+    margin-top: 0;
+    color: $brand-text-dark;
+    font-weight: 600;
+  }
+
+  h4 {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: $brand-text-dark;
+  }
+}
+
+/* =========================
+   REPEATER ROWS
+========================= */
+
+.spend,
+.repayment,
+.component-field {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+
+  input {
+    margin-right: 10px;
+    flex: 1;
+  }
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.add-spend,
+.add-repayment,
+.add-component {
+  margin-top: 10px;
+}
+
+.remove-field,
+.remove-kit {
+  margin-left: 10px;
+}
+
+.remove-kit {
+  &.button-secondary {
+    margin-top: 10px;
+    display: block;
+  }
+}
+
+/* =========================
+   LAST FIELDS ROW
+========================= */
+
+.lastfields {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+
+  > div {
+    flex: 1 1 calc(100% / 3);
+  }
+
+  input,
+  select {
+    width: 100%;
+    max-width: unset;
+  }
+}
+
+/* =========================
+   ACTION BAR
+========================= */
+
+.addsubmit {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 20px;
+
+  .submit {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* =========================
+   CSV UPLOAD
+========================= */
+
+.wrap {
+  h1 {
+    margin-bottom: 15px;
+  }
+
+  form {
+    margin-bottom: 30px;
+  }
+}
+
+/* =========================
+   DEBUG OUTPUT
+========================= */
+
+pre {
+  background: $brand-white;
+  padding: 10px;
+  border-radius: $radius-sm;
+  border: 1px solid $brand-border;
+  font-size: 12px;
+  color: $brand-text-dark;
+}

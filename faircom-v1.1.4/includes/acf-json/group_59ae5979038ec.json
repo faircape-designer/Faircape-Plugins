@@ -1,0 +1,385 @@
+{
+    "key": "group_59ae5979038ec",
+    "title": "Map settings",
+    "fields": [
+        {
+            "key": "field_5a02bf4bffb91",
+            "label": "Google Maps API Key",
+            "name": "google_maps_api_key",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "AIzaSyDoK0j77LxrMkc8xtLWj2Sa1mWqbHEi6X0",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_59ac451af053c",
+            "label": "Map height",
+            "name": "map_height",
+            "type": "text",
+            "instructions": "Enter height in px or vh units, eg. 500px",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "500px",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_59ae5988b9746",
+            "label": "Fill colour",
+            "name": "fill_color",
+            "type": "color_picker",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#C64F9B",
+            "enable_opacity": false,
+            "return_format": "string"
+        },
+        {
+            "key": "field_59ae5ba9b9749",
+            "label": "Fill opacity",
+            "name": "fill_opacity",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "1",
+                "0.9": "0.9",
+                "0.8": "0.8",
+                "0.7": "0.7",
+                "0.6": "0.6",
+                "0.5": "0.5",
+                "0.4": "0.4",
+                "0.3": "0.3",
+                "0.2": "0.2",
+                "0.1": "0.1"
+            },
+            "default_value": "0.3",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        },
+        {
+            "key": "field_59ae5bc1b974a",
+            "label": "Stroke weight",
+            "name": "stroke_weight",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "3": "3",
+                "2.5": "2.5",
+                "2": "2",
+                "1.5": "1.5",
+                "1": "1",
+                "0.5": "0.5"
+            },
+            "default_value": 1,
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        },
+        {
+            "key": "field_59ae5b11b9747",
+            "label": "Stroke colour",
+            "name": "stroke_color",
+            "type": "color_picker",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#C64F9B",
+            "enable_opacity": false,
+            "return_format": "string"
+        },
+        {
+            "key": "field_59ae5b4ab9748",
+            "label": "Stroke opacity",
+            "name": "stroke_opacity",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "1": "1",
+                "0.9": "0.9",
+                "0.8": "0.8",
+                "0.7": "0.7",
+                "0.6": "0.6",
+                "0.5": "0.5",
+                "0.4": "0.4",
+                "0.3": "0.3",
+                "0.2": "0.2",
+                "0.1": "0.1"
+            },
+            "default_value": "0.5",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 0,
+            "ajax": 0,
+            "return_format": "value",
+            "placeholder": ""
+        },
+        {
+            "key": "field_59ae43874112c",
+            "label": "Provider button",
+            "name": "provider_button",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Order now",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_59e5d76f4c244",
+            "label": "Static provider",
+            "name": "static_provider",
+            "type": "post_object",
+            "instructions": "Set this to include a static provider in the map search results (eg Internect). This provider will be visible, yet greyed out and disabled when the user searches in an area where this provider is not present.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "provider"
+            ],
+            "taxonomy": [],
+            "allow_null": 0,
+            "multiple": 0,
+            "return_format": "id",
+            "ui": 1
+        },
+        {
+            "key": "field_5a3238eb229d5",
+            "label": "Show static provider when unavailable",
+            "name": "show_static_provider_when_unavailable",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_59dcf4263d701",
+            "label": "No coverage button",
+            "name": "no_coverage_button",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Order now",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_59adaa51fcf6f",
+            "label": "Coverage available message",
+            "name": "coverage_message",
+            "type": "wysiwyg",
+            "instructions": "Message to display when there is fibre coverage in a selected location.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Congrats! there is fibre coverage in your area. Choose a provider to continue.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_59ada9c9fcf6e",
+            "label": "No coverage message",
+            "name": "no_coverage_message",
+            "type": "wysiwyg",
+            "instructions": "Message to display when there is no fibre coverage in a selected location.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Sorry, there does not appear to be coverage in your area yet. Click here to enquire and get notified when there is coverage in your area.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_5aa68250b101c",
+            "label": "Coming soon message",
+            "name": "planned_coverage_message",
+            "type": "wysiwyg",
+            "instructions": "Message to display when fibre coverage will soon be available in a selected location.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Good news! Fibre coverage is coming to your area soon. Enquire now and get notified as soon as fibre is in your area.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 1,
+            "delay": 0
+        },
+        {
+            "key": "field_5aa68271b101d",
+            "label": "Coming soon button",
+            "name": "planned_coverage_button",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Enquire now",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_5edf8272b5dfc",
+            "label": "Map Marker Icon",
+            "name": "marker_icon",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_5edf7d28b5dfb",
+            "label": "Map Marker Active Icon",
+            "name": "marker_active_icon",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "fibre-map-general-settings"
+            }
+        ]
+    ],
+    "menu_order": 3,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": false,
+    "modified": 1655055012
+}

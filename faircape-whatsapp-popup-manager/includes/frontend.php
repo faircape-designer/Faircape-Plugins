@@ -1,0 +1,59 @@
+<?php
+if (!defined('ABSPATH')) exit;
+
+/**
+ * Get WhatsApp numbers
+ */
+function fwpm_get_whatsapp_numbers() {
+    return [
+        'sales'   => get_option('fwpm_whatsapp_sales'),
+        'support' => get_option('fwpm_whatsapp_support'),
+    ];
+}
+
+/**
+ * Render WhatsApp Popup Button
+ */
+function fwpm_render_whatsapp_popup() {
+
+    $numbers = fwpm_get_whatsapp_numbers();
+
+    if (empty($numbers['sales']) && empty($numbers['support'])) {
+        return;
+    }
+    ?>
+    <div class="fwpm-popup">
+
+        <!-- Toggle Button -->
+        <button class="fwpm-button"><i class="fa-brands fa-whatsapp"></i></button>
+
+        <!-- Popup Panel -->
+        <div class="fwpm-panel">
+
+            <?php if (!empty($numbers['sales'])) : ?>
+                <a href="https://wa.me/<?php echo esc_attr($numbers['sales']); ?>"
+                   target="_blank"
+                   rel="noopener"
+                   class="fwpm-link fwpm-sales">
+                    <i class="fa-brands fa-whatsapp"></i> Sales Team
+                </a>
+            <?php endif; ?>
+
+            <?php if (!empty($numbers['support'])) : ?>
+                <a href="https://wa.me/<?php echo esc_attr($numbers['support']); ?>"
+                   target="_blank"
+                   rel="noopener"
+                   class="fwpm-link fwpm-support">
+                    <i class="fa-brands fa-whatsapp"></i> Support Team
+                </a>
+            <?php endif; ?>
+
+        </div>
+    </div>
+    <?php
+}
+
+/**
+ * Hook popup into footer
+ */
+add_action('wp_footer', 'fwpm_render_whatsapp_popup');

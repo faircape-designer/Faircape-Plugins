@@ -1,0 +1,326 @@
+$form-margin: 18px;
+
+#faircom-submit-success, #faircom-submit-error{
+	text-align: center;
+	padding: 40px;
+	margin-top: 60px;
+	margin-bottom: 60px;
+	margin-left: auto;
+	margin-right: auto;
+	background: lighten($success-color, 45%);
+	border:1px solid lighten($success-color, 40%);
+	color: $black;
+	font-weight: bold;
+	border-radius: 3px;
+}
+#faircom-submit-error{
+	background: lighten($alert-color, 45%);
+	border:1px solid lighten($alert-color, 40%);
+}
+#faircom-package-form, #faircom-package-form-no-coverage{
+
+	max-width: 560px;
+	margin-left: auto;
+	margin-right: auto;
+
+	p{
+		clear: both;
+	}
+	font-size: 15px;
+
+	@include clearfix;
+	label:not(.error){
+		font-size: 15px;
+		margin-bottom: 5px;
+		@include breakpoint(medium){
+			width: 170px;
+			line-height: 40px;
+			margin-bottom: $form-margin;
+			float:left;
+			clear: left;
+
+			&.checkbox{
+				clear: none;
+				float:right;
+				width: calc(100% - 170px);
+				margin-bottom: 5px;
+				line-height: 1.2;
+				cursor: pointer;
+				&:last-of-type{
+					margin-bottom: $form-margin;
+				}
+				&.full{
+					width: 100%;
+					float: none;
+					margin-bottom: $form-margin;
+				}
+			}
+
+		}
+	}
+
+
+	input[type=number]::-webkit-inner-spin-button,
+	input[type=number]::-webkit-outer-spin-button {
+	    -webkit-appearance: none;
+	    -moz-appearance: none;
+	    appearance: none;
+	    margin: 0;
+	}
+
+	label.error{
+		position: relative;
+		float:none;
+		display:block;
+		width:100%;
+	    @include breakpoint(medium){
+	    	left: 170px;
+	    	clear: left;
+	    	float:left;
+	    	display:inline-block;
+	    	width:auto;
+		}
+	    top: -15px;
+	    line-height: 1.2;
+	    font-size: 12px;
+	    color: $red;
+
+	}
+	.full + label.error{
+		left: 0;
+	}
+
+
+	.form-actions{
+		text-align: center;
+		padding-top: 15px;
+	}
+	input[type="submit"]{
+		min-width: 180px;
+		display: inline-block;
+		line-height: 44px;
+	    padding-bottom: 1px;
+	    font-size: 14px;
+	}
+
+
+	fieldset{
+		padding: 30px;
+		padding-top: 15px;
+		padding-bottom: 15px;
+		border:1px solid $border-color;
+		background: $white;
+		margin-bottom: 20px;
+		border-radius: 2px;
+
+	}
+	legend{
+		font-weight: bold;
+		font-size: 16px;
+	}
+
+	input[type="checkbox"],input[type="radio"]{
+		margin: 0;
+		margin-right: 8px;
+	}
+
+	.input-group,
+	input[type="text"],input[type="number"],input[type="tel"],input[type="email"],input[type="password"], select, textarea{
+		height: 40px;
+		line-height:38px;
+		padding-top: 0;
+		padding-bottom: 0;
+		box-shadow: none;
+		border:1px solid $border-color;
+		background: $light-grey;
+		margin-bottom: $form-margin;
+		font-size: 16px;
+		border-radius: 2px;
+		&.error{
+			border-color: $red;
+		}
+		@include breakpoint(medium){
+			float:left;
+			width: calc(100% - 170px);
+			&.width-50{
+				width: calc( (100% - 170px) / 2);
+			}
+		}
+		&:focus{
+			border-color: $teal;
+			background: $white;
+		}
+	}
+	textarea{
+		height: auto;
+		line-height: 1.4;
+		padding: 8px;
+
+	}
+
+#coupon_form{
+	@include clearfix;
+}
+#coupon_message{
+	margin-bottom:20px;
+	margin-top: -15px;
+	@include breakpoint(medium){
+		float:right;
+		width: calc(100% - 170px);
+		&.width-50{
+			width: calc( (100% - 170px) / 2);
+		}
+	}
+	&.error{
+		color:#cc4b37
+	}
+	&.success{
+		color:#27AE60;
+	}
+}
+
+	.input-group{
+		border:none;
+		*{margin-bottom:0;}
+		.input-group-button{
+			.button{
+				padding:0;
+				font-size: 12px;
+				min-width: unset;
+				padding-left: 15px!important;
+				padding-right: 15px!important;
+				line-height: 38px;
+			}
+		}
+	}
+
+
+
+	select{
+		background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="32" height="18" viewBox="0 0 32 18"><polygon points="0,0 32,0 16,18" style="fill: rgb%2851, 51, 51%29"></polygon></svg>')!important;
+	  background-size: 10px!important;
+		background-repeat: no-repeat!important;
+		background-position: calc(100% - 10px) center!important;
+		transition: none!important;
+	}
+
+
+	#location{
+		resize: none;
+		cursor: default;
+		min-height: 0;
+	}
+	.change-map-variable{
+			margin-bottom: 20px;
+			@include breakpoint(medium){
+				clear: both;
+				float:left;
+				position: relative;
+				left: 170px;
+				margin-top: -15px;
+				font-size: 14px;
+			}
+		}
+
+}
+
+#faircom-package-form{
+	fieldset{
+		border:none;
+		background: none;
+		padding: 0;
+	}
+	legend{
+		margin-bottom: 25px;
+	}
+	display: none;
+	&.wizard{
+		display: block;
+	}
+}
+
+#faircom-package-form-columns{
+	fieldset{
+		border:1px solid darken($border-color, 10%);
+		padding:20px;
+		padding-top:10px;
+	}
+	legend{
+		font-weight:bold;
+		margin-bottom:0;
+		font-size:17px;
+		color:$teal;
+		display: inline-block;
+	    background: none;
+	    width: auto;
+	    border: none;
+	}
+	.form-actions{
+		margin-top:30px;
+	}
+	select, textarea, input:not([type="checkbox"]){
+		margin-bottom:15px;
+	}
+
+
+	label.error {
+	    margin-top: -15px;
+	    color: $red;
+	    font-size: 13px;
+	    display:block;
+	    margin-bottom:15px;
+	}
+
+	label.checkbox + label.error{
+		margin-top:0;
+	}
+
+	label.checkbox{
+		font-weight:300;
+		padding-left:25px;
+		line-height:25px;
+		cursor:pointer;
+		margin-bottom:5px;
+		&:last-of-type{
+			margin-bottom:15px;
+		}
+		input{
+			float:left;
+			margin-left:-25px;
+			margin-bottom:0;
+			margin-right:0;
+			margin-top:8px;
+		}
+
+	}
+
+}
+
+
+.ipad-form{
+	max-width: 560px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+label.checkbox.full-width{
+	float:none!important;
+	width:100%!important;
+	margin-bottom:20px!important;
+	font-weight:300!important;
+}
+
+label.checkbox.full-width + label.error{
+	left:0!important;
+	display:block!important;
+	float:none!important;
+	top:0px!important;
+}
+
+
+.notice-message{
+	background: #f9f9f9;
+    padding: 15px;
+    border: solid 1px #ddd;
+    @include border-radius(3px);
+}
