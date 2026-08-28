@@ -76,3 +76,9 @@
         }
     }
 }
+
+.fwpm-out-of-hours {
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: not-allowed;
+}

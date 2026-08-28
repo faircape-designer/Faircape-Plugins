@@ -11,6 +11,27 @@ function fwpm_get_whatsapp_numbers() {
     ];
 }
 
+function fwpm_is_within_business_hours(): bool {
+
+    // Use WP timezone, fallback to SA timezone if needed
+    $tz = function_exists('wp_timezone')
+        ? wp_timezone()
+        : new DateTimeZone(get_option('timezone_string') ?: 'Africa/Johannesburg');
+
+    $now  = new DateTimeImmutable('now', $tz);
+
+    $day  = (int) $now->format('N'); // 1=Mon ... 7=Sun
+    $time = $now->format('H:i');
+
+    // Weekdays (Mon–Fri)
+    if ($day >= 1 && $day <= 5) {
+        return ($time >= '08:00' && $time <= '17:00');
+    }
+
+    // Weekends (Sat–Sun)
+    return ($time >= '09:00' && $time <= '15:00');
+}
+
 /**
  * Render WhatsApp Popup Button
  */

@@ -1,0 +1,59 @@
+$teal: #169DA7;
+$magenta:#bf2966;
+$brown: #89744F;
+$yellow: #FEB127;
+$light-grey:#fbfbfb;
+$white: #fff;
+$black: #000;
+$grey:#353C42;
+$border-color: darken($light-grey, 5%);
+$success-color: #7ABC40;
+$alert-color: #C1272D;
+$red:$alert-color;
+
+$button-background-color:$teal;
+$button-text-color: $white;
+
+
+$primary-color: $teal;
+$wizard-background:$white;
+
+
+
+@mixin teal-gradient{
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#5ec9dd+0,019aa8+100 */
+  background: rgb(94,201,221); /* Old browsers */
+  background: -moz-linear-gradient(top, rgba(94,201,221,1) 0%, rgba(1,154,168,1) 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(top, rgba(94,201,221,1) 0%,rgba(1,154,168,1) 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to bottom, rgba(94,201,221,1) 0%,rgba(1,154,168,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#5ec9dd', endColorstr='#019aa8',GradientType=0 ); /* IE6-9 */
+}
+
+@mixin teal-gradient-diagonal{
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#5ec9dd+0,019aa8+100 */
+  background: rgb(94,201,221); /* Old browsers */
+  background: -moz-linear-gradient(-45deg, rgba(94,201,221,1) 0%, rgba(1,154,168,1) 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(-45deg, rgba(94,201,221,1) 0%,rgba(1,154,168,1) 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(135deg, rgba(94,201,221,1) 0%,rgba(1,154,168,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#5ec9dd', endColorstr='#019aa8',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+}
+
+
+@mixin magenta-gradient{
+  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#c10d64+0,ed5542+100 */
+  background: rgb(193,13,100); /* Old browsers */
+  background: -moz-linear-gradient(left, rgba(193,13,100,1) 0%, rgba(237,85,66,1) 100%); /* FF3.6-15 */
+  background: -webkit-linear-gradient(left, rgba(193,13,100,1) 0%,rgba(237,85,66,1) 100%); /* Chrome10-25,Safari5.1-6 */
+  background: linear-gradient(to right, rgba(193,13,100,1) 0%,rgba(237,85,66,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#c10d64', endColorstr='#ed5542',GradientType=1 ); /* IE6-9 */
+}
+
+
+.teal-gradient{
+  @include teal-gradient;
+}
+
+
+.magenta-gradient{
+  @include magenta-gradient;
+}

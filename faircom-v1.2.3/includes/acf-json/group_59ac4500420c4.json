@@ -1,0 +1,223 @@
+{
+    "key": "group_59ac4500420c4",
+    "title": "Page Settings",
+    "fields": [
+        {
+            "key": "field_59b8f98dd1520",
+            "label": "Map shortcode",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "To create a coverage map, add the following shortcode into a page:\r\n\r\n<strong>[faircom_fibre_map]<\/strong>\r\n\r\nThen set the \"Map page\" to the page containing this shortcode.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_59b8f838db368",
+            "label": "Map page",
+            "name": "map_page",
+            "aria-label": "",
+            "type": "page_link",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "taxonomy": [],
+            "allow_null": 1,
+            "allow_archives": 1,
+            "multiple": 0
+        },
+        {
+            "key": "field_59b8fb0d2443e",
+            "label": "Form shortcode",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "To create a form page, add the following shortcode into a page:\r\n\r\n<strong>[faircom_fibre_enquiry_form]<\/strong>\r\n\r\nThen set the \"Form page\" to the page containing this shortcode.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_59b8f5be1c248",
+            "label": "Form page",
+            "name": "form_page",
+            "aria-label": "",
+            "type": "page_link",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "taxonomy": [],
+            "allow_null": 0,
+            "allow_archives": 1,
+            "multiple": 0
+        },
+        {
+            "key": "field_59b8fa9aad922",
+            "label": "Packages shortcode",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "To create a loop of packages, add the following shortcode into a page:\r\n\r\n<strong>[faircom_fibre_packages]<\/strong>\r\n\r\nFor a specific provider(s), add the provider IDs in comma separated list:\r\n<strong>[faircom_fibre_packages providers=\"3,1\"]<\/strong>\r\n\r\nFor a specific package type, add the \"home\" or \"business\":\r\n<strong>[faircom_fibre_packages package_type=\"business\"]<\/strong>\r\n\r\nTo create a slider\/carousel, add \"slider=\"true\":\r\n<strong>[faircom_fibre_packages slider=\"true\"]<\/strong>\r\n\r\nTo change the slider column count at different responsive breakpoints, add the desired value as small=\"1\" medium=\"2\" large=\"3\". Defaults are 1, 2, 3 respectively:\r\n<strong>[faircom_fibre_packages slider=\"true\" small=\"1\" medium=\"2\" large=\"3\"]<\/strong>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_59deec9820fc8",
+            "label": "Search widget",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "To create a search widget that runs a search and jumps to the map:\r\n\r\n<strong>[faircom_fibre_search_field]<\/strong>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5a12d536a90fd",
+            "label": "Debit terms page",
+            "name": "debit_terms_url",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_5a12d551a90fe",
+            "label": "Terms and conditions page",
+            "name": "terms_and_conditions_url",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_655b7706173e1",
+            "label": "FTTH SLA Page",
+            "name": "ftth_sla_page",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_5a16bd9a4a701",
+            "label": "Success page",
+            "name": "success_page",
+            "aria-label": "",
+            "type": "page_link",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "taxonomy": [],
+            "allow_null": 0,
+            "allow_archives": 1,
+            "multiple": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "fibre-map-general-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1700493081
+}

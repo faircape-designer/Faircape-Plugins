@@ -3,7 +3,7 @@
  * Plugin Name: Faircape WhatsApp Popup Manager
  * Plugin URI: https://faircape.co.za
  * Description: Display multiple WhatsApp numbers in a smart popup for sales and support.
- * Version: 1.0.0
+ * Version: 1.1.7
  * Author: Faircape
  * Author URI: https://faircape.co.za
  * Text Domain: faircape-whatsapp-popup-manager

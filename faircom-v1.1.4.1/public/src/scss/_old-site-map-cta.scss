@@ -1,0 +1,124 @@
+.map-cta{
+  box-shadow: 1px 1px 10px rgba(0,0,0,0.25);
+  border-radius: 5px;
+  margin-top: -72px;
+  @include breakpoint(medium){
+    border-radius: 5px;
+    margin-top: -75px;
+  }
+  overflow: hidden;
+  position: relative;
+  z-index: 95;
+
+  @include breakpoint(small only){
+    max-width: calc(100% - 40px);
+    margin-left: 20px;
+  }
+
+
+  .text{
+    @include breakpoint(small only){
+      background: $teal;
+      @include teal-gradient;
+      &:before{
+        content:"";
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        background: $teal;
+        transform: rotate(45deg);
+        bottom:-10px;
+        left: 50%;
+        margin-left: -10px;
+        z-index: -1;
+      }
+    }
+    position: relative;
+    z-index: 2;
+    overflow: visible;
+    @include breakpoint(medium){
+      &:before{
+        content:"";
+        display: block;
+        z-index: 0;
+        background: $teal;
+        @include teal-gradient-diagonal;
+        width: calc(#{$grid-row-width} / 3);
+        height: calc(#{$grid-row-width} / 3);
+        position: absolute;
+        right: 0;
+        transform: rotate(-45deg);
+      }
+    }
+
+    .cell{
+      position: relative;
+      z-index: 2;
+      font-size: 18px;
+      color: $white;
+      text-transform: uppercase;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.2;
+      padding: 15px;
+      max-width: 80%;
+      @include breakpoint(medium){
+        text-align: left;
+        padding: 30px;
+        padding-right: 0;
+        font-size: 22px;
+        max-width: none;
+      }
+      @include breakpoint(large){
+        text-align: left;
+        padding-left: 50px;
+        font-size: 24px;
+      }
+    }
+  }
+
+  .map-field{
+    position: relative;
+    z-index: 0;
+    cursor: pointer;
+    padding: 30px;
+    @include breakpoint(medium){
+      padding: 50px;
+    }
+    background: $light-gray;
+    background-image: url('/wp-content/themes/foundationpress/dist/assets/images/map-dummy.png');
+    @include fullscreen-background;
+    position: relative;
+
+    .field{
+      z-index: 1;
+      position: relative;
+      background: $white;
+      box-shadow: 1px 1px 20px rgba(0,0,0,0.25);
+      padding-left: 20px;
+      color: lighten($black, 30%);
+      font-style: italic;
+      font-weight: bold;
+      height: 46px;
+      line-height: 46px;
+      font-size: 13px;
+      border-radius: 5px;
+      @include breakpoint(medium){
+        width: calc(100% - 50px);
+        height: 50px;
+        line-height: 50px;
+        font-size: 1rem;
+      }
+    }
+
+    .search-icon{
+      width: 24px;
+      height: 24px;
+      line-height: 1;
+      position: absolute;
+      @include vertical-center;
+      right: 15px;
+    }
+  }
+
+}
